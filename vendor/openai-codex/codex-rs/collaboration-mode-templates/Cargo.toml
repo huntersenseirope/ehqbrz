@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+edition.workspace = true
+license.workspace = true
+name = "codex-collaboration-mode-templates"
+version.workspace = true
+
+[lib]
+doctest = false
+name = "codex_collaboration_mode_templates"
+path = "src/lib.rs"
+test = false
+
+[lints]
+workspace = true

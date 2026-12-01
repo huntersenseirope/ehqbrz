@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+config:
+  MD013: false
+  MD024:
+    siblings_only: true
+  MD033:
+    allowed_elements:
+      - details
+      - summary
+  MD060: false
+
+globs:
+  - "*.md"
+  - "docs/**/*.md"
+
+ignores:
+  - "vendor/**"

@@ -1,0 +1,46 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Project-managed runtime and dependency state
+.alta/
+node_modules/
+.pnpm-store/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/*.py[cod]
+target/
+
+# Coverage, logs, and local reports
+coverage/
+.coverage
+htmlcov/
+*.log
+*.pid
+/output/
+/showcase/
+.impeccable/
+.playwright-cli/
+alta-dashboard/dist/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+/Resource API Keys/
+/LLM API Keys/
+/credentials/
+/secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Reviewed public certificate fixtures required by the pinned Codex tests.
+!vendor/openai-codex/codex-rs/http-client/tests/fixtures/*.pem
+
+# Editor and operating-system state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

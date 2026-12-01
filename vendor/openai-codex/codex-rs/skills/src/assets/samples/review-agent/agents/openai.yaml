@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Review Agent"
+  short_description: "Find actionable bugs in code changes"
+  default_prompt: "Use $review-agent to review the requested code changes and return actionable findings."
+policy:
+  allow_implicit_invocation: false
